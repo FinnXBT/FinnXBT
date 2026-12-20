@@ -1,11 +1,11 @@
-# Hi, I’m Finn 👋
+# Finn Lee · Web3 & AI Developer
 
-I build web tools for AI developers and explore how crypto markets work. I like following a request all the way from a button in the browser to the server that handles it.
+I build crypto trading systems in **Go** and AI developer tools in **TypeScript**.
 
-### What I’m working on
+### Current projects
 
-- **AI APIs** — Making it easier to compare models and understand what each request costs.
-- **Automation** — Turning a Git push into a preview I can test before shipping an update.
-- **Web3** — Exploring how order books and matching engines work in Go.
+**Go Trading Lab** · Web3  
+A playground for exchange mechanics. I’m exploring how orders queue, match, and fill at different prices.
 
-**Tools I use** &nbsp; `TypeScript` · `Go` · `GitHub Actions` · `Nginx`
+**[BoxAPI](https://boxapi.dev/home)** · AI  
+A gateway for AI models. I’m building the interface developers use to compare models, check pricing, and manage API access.
